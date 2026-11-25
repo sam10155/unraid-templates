@@ -93,9 +93,9 @@
     Type="Variable"
     Name="VER"
     Target="VER"
-    Default="100596"
+    Default="100642"
     Description="Version of the modpack to download."
     Display="always"
     Required="false"
-    Mask="false">100596</Config>
+    Mask="false">100642</Config>
 </Container>
